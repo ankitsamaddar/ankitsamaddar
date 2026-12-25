@@ -5,7 +5,7 @@
 
 <!-- HEADER BANNER (kyechan99/capsule-render) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:1a1b26&height=210&section=header&text=Ankit%20Samaddar&fontSize=52&fontColor=7aa2f7&fontAlignY=38&desc=AI%20%26%20Developer%20Tooling%20%E2%80%A2%20Edge%20VLMs%20%E2%80%A2%20Generative%20Vision&descAlignY=61&descSize=17&descColor=bb9af7&animation=fadeIn" width="100%" alt="Header Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:1a1b26&height=210&section=header&text=Ankit%20Samaddar&fontSize=52&fontColor=7aa2f7&fontAlignY=38&desc=AI%20%2B%20Developer%20Tooling%20%E2%80%A2%20Edge%20VLMs%20%E2%80%A2%20Generative%20Vision&descAlignY=61&descSize=17&descColor=bb9af7&animation=fadeIn" width="100%" alt="Header Banner"/>
 </div>
 
 <!-- TYPING SVG (DenverCoder1/readme-typing-svg) -->
@@ -129,5 +129,5 @@ open_source_interests:
 
 <!-- FOOTER BANNER (kyechan99/capsule-render) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:1a1b26&height=120&section=footer&text=Building+open-source+AI+%26+tooling+%E2%9A%A1&fontSize=21&fontColor=bb9af7&fontAlignY=68" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:1a1b26&height=120&section=footer&text=Building%20open-source%20AI%20%2B%20tooling%20%E2%9A%A1&fontSize=21&fontColor=bb9af7&fontAlignY=68" width="100%" alt="Footer Banner" />
 </div>
