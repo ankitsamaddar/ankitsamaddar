@@ -77,6 +77,15 @@ open_source_interests:
 
 ---
 
+## 🧩 Problem Solving
+
+<div align="center">
+  <img height="185" src="https://leetcode-stats-six.vercel.app/api?username=ankitsamaddar&theme=tokyonight" alt="LeetCode Stats" />
+  <img height="185" src="https://gfgstatscard.vercel.app/ankitsamaddar" alt="GeeksforGeeks Stats" />
+</div>
+
+---
+
 ## 📊 GitHub Analytics
 
 <!-- PROFILE SUMMARY CARDS (vn7n24fzkq/github-profile-summary-cards via .github/workflows/summary-cards.yml — self-hosted SVGs) -->
