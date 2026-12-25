@@ -80,8 +80,9 @@ open_source_interests:
 ## 🧩 Problem Solving
 
 <div align="center">
-  <img height="185" src="https://leetcode-stats-six.vercel.app/api?username=ankitsamaddar&theme=tokyonight" alt="LeetCode Stats" />
-  <img height="185" src="https://gfgstatscard.vercel.app/ankitsamaddar" alt="GeeksforGeeks Stats" />
+  <img width="48%" src="https://leetcard.jacoblin.cool/ankitsamaddar?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+  &nbsp;&nbsp;
+  <img width="48%" src="https://gfgstatscard.vercel.app/ankitsamaddar" alt="GeeksforGeeks Stats" />
 </div>
 
 ---
